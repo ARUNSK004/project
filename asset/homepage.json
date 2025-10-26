@@ -1,0 +1,199 @@
+  {"Home":
+    [
+  
+  {
+    "id": "1",
+    "title": "Senior Frontend Developer",
+    "company": "TechNova",
+    "skills": ["React", "TypeScript", "CSS"],
+    "salary": "$100k - $140k",
+    "location": "Remote",
+    "description": "Build polished UI components and reusable systems.",
+    "score": {
+      "React": 85,
+      "TypeScript": 75,
+      "CSS": 65
+    },
+    "postedDate": "2025-10-10",
+    "endDate": "2025-11-10"
+  },
+  {
+    "id": "2",
+    "title": "Data Scientist - AI/ML",
+    "company": "DataGenius",
+    "skills": ["Python", "ML", "Pandas"],
+    "salary": "$120k - $180k",
+    "location": "Bengaluru",
+    "description": "Design ML pipelines and production models.",
+    "score": {
+      "Python": 90,
+      "ML": 85,
+      "Pandas": 80
+    },
+    "postedDate": "2025-10-05",
+    "endDate": "2025-11-05"
+  },
+  {
+    "id": "3",
+    "title": "Full Stack Engineer (Node/Mongo)",
+    "company": "WebWeaver",
+    "skills": ["Node.js", "MongoDB", "Express"],
+    "salary": "$90k - $130k",
+    "location": "Hyderabad",
+    "description": "Implement APIs and backend services.",
+    "score": {
+      "Node.js": 80,
+      "MongoDB": 75,
+      "Express": 70
+    },
+    "postedDate": "2025-10-12",
+    "endDate": "2025-11-12"
+  },
+  {
+    "id": "4",
+    "title": "Product Designer",
+    "company": "PixelForge",
+    "skills": ["Figma", "UX", "Prototyping"],
+    "salary": "$70k - $100k",
+    "location": "Remote",
+    "description": "Design delightful user experiences.",
+    "score": {
+      "Figma": 80,
+      "UX": 85,
+      "Prototyping": 75
+    },
+    "postedDate": "2025-10-08",
+    "endDate": "2025-11-08"
+  },
+  {
+    "id": "5",
+    "title": "Backend Engineer - Go",
+    "company": "ScaleUp",
+    "skills": ["Go", "Kubernetes", "Microservices"],
+    "salary": "$110k - $150k",
+    "location": "Pune",
+    "description": "Scale backend services and optimize performance.",
+    "score": {
+      "Go": 85,
+      "Kubernetes": 80,
+      "Microservices": 75
+    },
+    "postedDate": "2025-10-15",
+    "endDate": "2025-11-15"
+  },
+  {
+    "id": "6",
+    "title": "DevOps Engineer",
+    "company": "CloudOps",
+    "skills": ["AWS", "Docker", "CI/CD"],
+    "salary": "$100k - $140k",
+    "location": "Chennai",
+    "description": "Automate deployments and manage cloud infrastructure.",
+    "score": {
+      "AWS": 90,
+      "Docker": 85,
+      "CI/CD": 80
+    },
+    "postedDate": "2025-10-18",
+    "endDate": "2025-11-18"
+  },
+   {
+    "id": "7",
+    "title": "junior Frontend Developer",
+    "company": "TechNova",
+    "skills": ["React", "TypeScript", "CSS"],
+    "salary": "$100k - $140k",
+    "location": "Remote",
+    "description": "Build polished UI components and reusable systems.",
+    "score": {
+      "React": 85,
+      "TypeScript": 75,
+      "CSS": 65
+    },
+    "postedDate": "2025-10-10",
+    "endDate": "2025-11-10"
+  },
+   {
+    "id": "8",
+    "title": "Senior backend Developer",
+    "company": "TechNova",
+    "skills": ["React", "TypeScript", "CSS"],
+    "salary": "$100k - $140k",
+    "location": "Remote",
+    "description": "Build polished UI components and reusable systems.",
+    "score": {
+      "React": 85,
+      "TypeScript": 75,
+      "CSS": 65
+    },
+    "postedDate": "2025-10-10",
+    "endDate": "2025-11-10"
+  }
+],
+
+  "questions":[
+  {
+    "skill": "python",
+    "question": "What is a list comprehension in Python?",
+    "options": [
+      "A syntax to create a new list using an existing iterable",
+      "A function to compress lists",
+      "A loop that modifies tuples",
+      "A type of dictionary"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "skill": "python",
+    "question": "Which keyword is used to define a function in Python?",
+    "options": ["function", "def", "define", "lambda"],
+    "answerIndex": 1
+  },
+  {
+    "skill": "sql",
+    "question": "Which SQL statement is used to extract data from a database?",
+    "options": ["GET", "EXTRACT", "SELECT", "OPEN"],
+    "answerIndex": 2
+  },
+  {
+    "skill": "sql",
+    "question": "What does the WHERE clause do?",
+    "options": [
+      "Sorts records in a table",
+      "Filters records meeting a condition",
+      "Deletes specific records",
+      "Defines new columns"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "skill": "mongodb",
+    "question": "Which command is used to display all documents in a collection?",
+    "options": ["show collections", "find()", "db()", "display()"],
+    "answerIndex": 1
+  },
+  {
+    "skill": "mongodb",
+    "question": "What is the default port number for MongoDB?",
+    "options": ["3306", "8080", "27017", "5432"],
+    "answerIndex": 2
+  }
+],
+"companies": [
+  {
+    "id": "c1",
+    "name": "TechNova",
+    "industry": "IT-services",
+    "logoUrl": "https://picsum.photos/seed/technova/200/",
+    "description": "Fast-growing frontend team building design systems and web apps."
+  },
+  {
+    "id": "c2",
+    "name": "DataGenius",
+    "industry": "MNC",
+    "logoUrl": "https://picsum.photos/seed/datagenius/200/ ",
+    "description": "We build ML products for healthcare."
+  }
+]
+
+}
